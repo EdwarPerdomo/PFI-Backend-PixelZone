@@ -1,0 +1,135 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PixelZone API REST - Proyecto Final Integrador Back-End Node.js">
+    <title>PixelZone | API REST</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">PIXEL<span>ZONE</span></div>
+        <div class="status">
+            <span class="status-dot"></span>
+            API ONLINE
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Presentación del proyecto -->
+        <section class="hero">
+            <span class="subtitle">BACK-END PROJECT · 2026</span>
+
+            <h1>PixelZone <span>API REST</span></h1>
+
+            <p>
+                API REST para la gestión de productos tecnológicos,
+                desarrollada con Node.js, Express y Firebase Cloud Firestore,
+                con autenticación mediante JWT.
+            </p>
+
+            <div class="actions">
+                <a href="/api/products" class="btn btn-primary" target="_blank" rel="noopener">
+                    Explorar productos
+                </a>
+
+                <a href="https://github.com/EdwarPerdomo/PFI-Backend-PixelZone"
+                   class="btn btn-secondary" target="_blank" rel="noopener">
+                    Ver repositorio
+                </a>
+            </div>
+        </section>
+
+        <!-- Tecnologías principales -->
+        <section class="technologies">
+
+            <article class="card">
+                <span class="card-icon">⚙️</span>
+                <h3>Node.js & Express</h3>
+                <p>Servidor y arquitectura REST</p>
+            </article>
+
+            <article class="card">
+                <span class="card-icon">🔥</span>
+                <h3>Firebase Firestore</h3>
+                <p>Persistencia de datos en la nube</p>
+            </article>
+
+            <article class="card">
+                <span class="card-icon">🔐</span>
+                <h3>JWT</h3>
+                <p>Autenticación y seguridad</p>
+            </article>
+
+        </section>
+
+        <!-- Endpoints disponibles -->
+        <section class="endpoints">
+            <h2>Endpoints disponibles</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Método</th>
+                            <th>Endpoint</th>
+                            <th>Descripción</th>
+                            <th>Acceso</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/api/products</code></td>
+                            <td>Listar productos</td>
+                            <td>Público</td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="method get">GET</span></td>
+                            <td><code>/api/products/:id</code></td>
+                            <td>Consultar producto</td>
+                            <td>Público</td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="method post">POST</span></td>
+                            <td><code>/auth/login</code></td>
+                            <td>Obtener token JWT</td>
+                            <td>Público</td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="method post">POST</span></td>
+                            <td><code>/api/products/create</code></td>
+                            <td>Crear producto</td>
+                            <td>JWT</td>
+                        </tr>
+
+                        <tr>
+                            <td><span class="method delete">DELETE</span></td>
+                            <td><code>/api/products/:id</code></td>
+                            <td>Eliminar producto</td>
+                            <td>JWT</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Información del autor -->
+    <footer>
+        <p>Desarrollado por <strong>Edwar G. Perdomo R.</strong></p>
+        <p>Proyecto Final Integrador – Back-End Node.js</p>
+        <p>Talento Tech | Buenos Aires | 2026</p>
+    </footer>
+
+</body>
+</html>
